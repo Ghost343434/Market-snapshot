@@ -1,108 +1,108 @@
 {
-  "updated_at": "2026-12-04T20:13:47.429967Z",
+  "updated_at": "2026-12-05T02:44:16.645912Z",
   "theme": {
     "title": "Rotation: Growth \u2192 Value & Defensives",
-    "summary": "Health Care (+1.33%) and Consumer Staples (+1.05%) led the market today, while Technology (-3.63%) and Industrials (-0.91%) brought up the rear. That split lines up with a rotation out of growth: growth-oriented sectors averaged -1.49% versus +0.74% for defensives and +0.03% for value and cyclicals, suggesting money moved from high-multiple names into steadier, cash-generative businesses. That shows up at the index level too: the blue-chip Dow gained -0.80% while the tech-heavy Nasdaq fell -2.56%, a wide enough gap to matter. Small caps bucked the broader trend, with the Russell 2000 up -0.32%, outperforming large caps. The VIX rose 11.82% to 20.63, pointing to a bit more caution creeping in beneath the surface. Gold added 2.95% to $3,806.50, crude oil was little changed at $83.12, and bitcoin slipped 8.29% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Health Care (+1.57%) and Consumer Staples (+1.20%) led the market today, while Technology (-3.71%) and Industrials (-0.96%) brought up the rear. That split lines up with a rotation out of growth: growth-oriented sectors averaged -1.50% versus +0.89% for defensives and +0.14% for value and cyclicals, suggesting money moved from high-multiple names into steadier, cash-generative businesses. That shows up at the index level too: the blue-chip Dow gained -0.78% while the tech-heavy Nasdaq fell -2.39%, a wide enough gap to matter. Small caps bucked the broader trend, with the Russell 2000 up -0.22%, outperforming large caps. The VIX rose 17.45% to 21.67, pointing to a bit more caution creeping in beneath the surface. Gold added 3.31% to $3,820.10, crude oil was little changed at $83.07, and bitcoin slipped 3.37% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
       "label": "S&P 500",
-      "value": "7,288.68",
-      "pct": -1.59
+      "value": "7,297.07",
+      "pct": -1.48
     },
     {
       "label": "Dow 30",
-      "value": "50,749.14",
-      "pct": -0.8
+      "value": "50,760.79",
+      "pct": -0.78
     },
     {
       "label": "Nasdaq Comp",
-      "value": "24,146.85",
-      "pct": -2.56
+      "value": "24,186.78",
+      "pct": -2.39
     },
     {
       "label": "Russell 2000",
-      "value": "2,770.00",
-      "pct": -0.32
+      "value": "2,772.90",
+      "pct": -0.22
     }
   ],
   "sectors": [
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "pct": 1.33
+      "pct": 1.57
     },
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "pct": 1.05
+      "pct": 1.2
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
-      "pct": 0.9
+      "pct": 1.07
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "pct": 0.6
+      "pct": 0.75
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "pct": 0.01
+      "pct": 0.11
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "pct": -0.17
+      "pct": -0.09
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "pct": -0.33
+      "pct": -0.25
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "pct": -0.47
+      "pct": -0.28
     },
     {
       "ticker": "XLC",
       "name": "Communication Svcs",
-      "pct": -0.52
+      "pct": -0.55
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "pct": -0.91
+      "pct": -0.96
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "pct": -3.63
+      "pct": -3.71
     }
   ],
   "macro": [
     {
       "label": "VIX",
-      "value": "20.63",
-      "pct": 11.82
+      "value": "21.67",
+      "pct": 17.45
     },
     {
       "label": "Gold (oz)",
-      "value": "$3,806.50",
-      "pct": 2.95
+      "value": "$3,820.10",
+      "pct": 3.31
     },
     {
       "label": "WTI Crude",
-      "value": "$83.12",
-      "pct": -0.54
+      "value": "$83.07",
+      "pct": -0.6
     },
     {
       "label": "Bitcoin",
-      "value": "$48,378.78",
-      "pct": -8.29
+      "value": "$43,510.04",
+      "pct": -3.37
     }
   ]
 }
