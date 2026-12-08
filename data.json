@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T01:08:10.810392Z",
+  "updated_at": "2026-12-08T06:57:28.965718Z",
   "theme": {
     "title": "Mixed / Stock-Picker's Market",
-    "summary": "Communication Svcs (+2.81%) and Health Care (-0.06%) led the market today, while Consumer Discretionary (-2.18%) and Industrials (-2.05%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -0.19%, defensives -0.27%, and value/cyclicals -0.94% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -1.02%, Dow -0.68%, Nasdaq -1.51% \u2014 without one clearly dominating. Small caps underperformed as well, with the Russell 2000 at -1.69%, hinting the move favored large, established balance sheets over smaller, more rate-sensitive companies. The VIX rose 7.44% to 23.26, pointing to a bit more caution creeping in beneath the surface. Gold slipped 0.09% to $3,788.80, crude oil was little changed at $81.21, and bitcoin slipped 1.48% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Communication Svcs (+2.81%) and Consumer Staples (-0.10%) led the market today, while Consumer Discretionary (-2.18%) and Industrials (-2.05%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -0.19%, defensives -0.31%, and value/cyclicals -0.95% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -1.02%, Dow -0.68%, Nasdaq -1.51% \u2014 without one clearly dominating. Small caps underperformed as well, with the Russell 2000 at -1.69%, hinting the move favored large, established balance sheets over smaller, more rate-sensitive companies. The VIX rose 7.44% to 23.26, pointing to a bit more caution creeping in beneath the surface. Gold added 0.13% to $3,808.40, crude oil was little changed at $81.27, and bitcoin gained 0.33% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
@@ -33,24 +33,24 @@
       "pct": 2.81
     },
     {
-      "ticker": "XLV",
-      "name": "Health Care",
-      "pct": -0.06
-    },
-    {
       "ticker": "XLP",
       "name": "Consumer Staples",
       "pct": -0.1
     },
     {
-      "ticker": "XLF",
-      "name": "Financials",
-      "pct": -0.18
+      "ticker": "XLV",
+      "name": "Health Care",
+      "pct": -0.17
     },
     {
       "ticker": "XLRE",
       "name": "Real Estate",
       "pct": -0.18
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "pct": -0.27
     },
     {
       "ticker": "XLU",
@@ -91,18 +91,18 @@
     },
     {
       "label": "Gold (oz)",
-      "value": "$3,788.80",
-      "pct": -0.09
+      "value": "$3,808.40",
+      "pct": 0.13
     },
     {
       "label": "WTI Crude",
-      "value": "$81.21",
-      "pct": -3.83
+      "value": "$81.27",
+      "pct": 0.04
     },
     {
       "label": "Bitcoin",
-      "value": "$46,978.04",
-      "pct": -1.48
+      "value": "$47,557.83",
+      "pct": 0.33
     }
   ]
 }
