@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T05:09:46.944623Z",
+  "updated_at": "2026-12-11T10:45:03.432581Z",
   "theme": {
     "title": "Mixed / Stock-Picker's Market",
-    "summary": "Consumer Staples (-1.57%) and Communication Svcs (-1.63%) led the market today, while Technology (-4.84%) and Materials (-4.11%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -2.88%, defensives -1.94%, and value/cyclicals -2.94% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -2.91%, Dow -3.13%, Nasdaq -3.03% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at -3.02%. The VIX rose 26.65% to 26.23, pointing to a bit more caution creeping in beneath the surface. Gold slipped 3.83% to $3,672.70, crude oil was little changed at $79.80, and bitcoin slipped 0.34% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Communication Svcs (+0.44%) and Technology (+0.33%) led the market today, while Materials (-4.11%) and Real Estate (-1.97%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged +0.34%, defensives -0.06%, and value/cyclicals -1.33% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -2.91%, Dow -3.13%, Nasdaq -3.03% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at -3.02%. The VIX fell 0.95% to 26.00, which reads as an orderly rotation rather than panic-driven selling. Gold added 2.13% to $3,750.60, crude oil was little changed at $77.66, and bitcoin slipped 0.35% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
@@ -28,19 +28,49 @@
   ],
   "sectors": [
     {
-      "ticker": "XLP",
-      "name": "Consumer Staples",
-      "pct": -1.57
-    },
-    {
       "ticker": "XLC",
       "name": "Communication Svcs",
-      "pct": -1.63
+      "pct": 0.44
+    },
+    {
+      "ticker": "XLK",
+      "name": "Technology",
+      "pct": 0.33
+    },
+    {
+      "ticker": "XLY",
+      "name": "Consumer Discretionary",
+      "pct": 0.26
+    },
+    {
+      "ticker": "XLP",
+      "name": "Consumer Staples",
+      "pct": 0.12
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "pct": -1.64
+      "pct": -0.08
+    },
+    {
+      "ticker": "XLU",
+      "name": "Utilities",
+      "pct": -0.14
+    },
+    {
+      "ticker": "XLF",
+      "name": "Financials",
+      "pct": -0.16
+    },
+    {
+      "ticker": "XLV",
+      "name": "Health Care",
+      "pct": -0.17
+    },
+    {
+      "ticker": "XLI",
+      "name": "Industrials",
+      "pct": -0.31
     },
     {
       "ticker": "XLRE",
@@ -48,61 +78,31 @@
       "pct": -1.97
     },
     {
-      "ticker": "XLU",
-      "name": "Utilities",
-      "pct": -1.99
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary",
-      "pct": -2.17
-    },
-    {
-      "ticker": "XLV",
-      "name": "Health Care",
-      "pct": -2.26
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financials",
-      "pct": -2.96
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrials",
-      "pct": -4.04
-    },
-    {
       "ticker": "XLB",
       "name": "Materials",
       "pct": -4.11
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology",
-      "pct": -4.84
     }
   ],
   "macro": [
     {
       "label": "VIX",
-      "value": "26.23",
-      "pct": 26.65
+      "value": "26.00",
+      "pct": -0.95
     },
     {
       "label": "Gold (oz)",
-      "value": "$3,672.70",
-      "pct": -3.83
+      "value": "$3,750.60",
+      "pct": 2.13
     },
     {
       "label": "WTI Crude",
-      "value": "$79.80",
-      "pct": -2.8
+      "value": "$77.66",
+      "pct": -2.69
     },
     {
       "label": "Bitcoin",
-      "value": "$46,721.36",
-      "pct": -0.34
+      "value": "$46,712.95",
+      "pct": -0.35
     }
   ]
 }
