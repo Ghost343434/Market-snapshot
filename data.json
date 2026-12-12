@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-12T04:59:18.749931Z",
+  "updated_at": "2026-12-12T10:51:27.950330Z",
   "theme": {
     "title": "Rotation: Value/Defensives \u2192 Growth",
-    "summary": "Technology (+1.85%) and Communication Svcs (+1.77%) led the market today, while Energy (-4.82%) and Utilities (-2.63%) brought up the rear. Growth sectors outpaced the rest, averaging +1.56% versus -1.12% for defensives and -0.82% for value, consistent with risk appetite favoring higher-beta names. That shows up at the index level too: the tech-heavy Nasdaq gained +1.06% while the blue-chip Dow lagged at -0.29%. Small caps underperformed as well, with the Russell 2000 at -0.27%, hinting the move favored large, established balance sheets over smaller, more rate-sensitive companies. The VIX fell 11.43% to 23.25, which reads as an orderly rotation rather than panic-driven selling. Gold added 2.20% to $3,753.40, crude oil was little changed at $76.95, and bitcoin gained 1.37% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Technology (+1.85%) and Communication Svcs (+1.77%) led the market today, while Energy (-4.82%) and Utilities (-2.63%) brought up the rear. Growth sectors outpaced the rest, averaging +1.56% versus -1.12% for defensives and -0.82% for value, consistent with risk appetite favoring higher-beta names. That shows up at the index level too: the tech-heavy Nasdaq gained +1.06% while the blue-chip Dow lagged at -0.29%. Small caps underperformed as well, with the Russell 2000 at -0.27%, hinting the move favored large, established balance sheets over smaller, more rate-sensitive companies. The VIX fell 11.43% to 23.25, which reads as an orderly rotation rather than panic-driven selling. Gold added 1.94% to $3,743.70, crude oil was little changed at $77.20, and bitcoin gained 1.55% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
@@ -91,18 +91,18 @@
     },
     {
       "label": "Gold (oz)",
-      "value": "$3,753.40",
-      "pct": 2.2
+      "value": "$3,743.70",
+      "pct": 1.94
     },
     {
       "label": "WTI Crude",
-      "value": "$76.95",
-      "pct": -3.58
+      "value": "$77.20",
+      "pct": -3.27
     },
     {
       "label": "Bitcoin",
-      "value": "$47,576.38",
-      "pct": 1.37
+      "value": "$47,662.22",
+      "pct": 1.55
     }
   ]
 }
