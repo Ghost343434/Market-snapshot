@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T05:30:20.617290Z",
+  "updated_at": "2026-12-16T09:23:40.901406Z",
   "theme": {
     "title": "Mixed / Stock-Picker's Market",
-    "summary": "Real Estate (-0.01%) and Utilities (-0.69%) led the market today, while Energy (-2.47%) and Materials (-2.34%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -1.20%, defensives -1.32%, and value/cyclicals -1.73% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -1.30%, Dow -1.62%, Nasdaq -0.86% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at -1.36%. The VIX rose 3.34% to 25.40, pointing to a bit more caution creeping in beneath the surface. Gold added 0.10% to $3,712.80, crude oil was little changed at $76.55, and bitcoin gained 1.63% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Real Estate (-0.01%) and Energy (-0.04%) led the market today, while Materials (-2.34%) and Financials (-1.99%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -1.20%, defensives -1.32%, and value/cyclicals -1.24% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -1.30%, Dow -1.62%, Nasdaq -0.86% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at -1.36%. The VIX fell 4.14% to 24.33, which reads as an orderly rotation rather than panic-driven selling. Gold slipped 0.78% to $3,680.30, crude oil was little changed at $76.44, and bitcoin slipped 1.26% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
@@ -31,6 +31,11 @@
       "ticker": "XLRE",
       "name": "Real Estate",
       "pct": -0.01
+    },
+    {
+      "ticker": "XLE",
+      "name": "Energy",
+      "pct": -0.04
     },
     {
       "ticker": "XLU",
@@ -76,33 +81,28 @@
       "ticker": "XLB",
       "name": "Materials",
       "pct": -2.34
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy",
-      "pct": -2.47
     }
   ],
   "macro": [
     {
       "label": "VIX",
-      "value": "25.40",
-      "pct": 3.34
+      "value": "24.33",
+      "pct": -4.14
     },
     {
       "label": "Gold (oz)",
-      "value": "$3,712.80",
-      "pct": 0.1
+      "value": "$3,680.30",
+      "pct": -0.78
     },
     {
       "label": "WTI Crude",
-      "value": "$76.55",
-      "pct": 0.01
+      "value": "$76.44",
+      "pct": -0.13
     },
     {
       "label": "Bitcoin",
-      "value": "$44,960.83",
-      "pct": 1.63
+      "value": "$43,681.69",
+      "pct": -1.26
     }
   ]
 }
