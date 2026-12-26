@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T18:14:55.658514Z",
+  "updated_at": "2026-12-26T00:47:01.784829Z",
   "theme": {
     "title": "Broad Rally",
-    "summary": "Communication Svcs (+1.21%) and Real Estate (+1.19%) led the market today, while Technology (+0.25%) and Industrials (+0.39%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged +0.66%, defensives +0.66%, and value/cyclicals +0.87% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 +0.72%, Dow +0.88%, Nasdaq +0.63% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at +0.47%. The VIX fell 5.48% to 14.82, which reads as an orderly rotation rather than panic-driven selling. Gold slipped 0.30% to $3,646.70, crude oil was little changed at $80.93, and bitcoin gained 0.35% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Communication Svcs (+1.21%) and Real Estate (+1.19%) led the market today, while Technology (+0.25%) and Industrials (+0.39%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged +0.66%, defensives +0.66%, and value/cyclicals +0.87% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 +0.72%, Dow +0.88%, Nasdaq +0.63% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at +0.47%. The VIX fell 5.48% to 14.82, which reads as an orderly rotation rather than panic-driven selling. Gold slipped 0.30% to $3,646.70, crude oil was little changed at $80.93, and bitcoin slipped 0.02% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
@@ -101,8 +101,8 @@
     },
     {
       "label": "Bitcoin",
-      "value": "$49,354.30",
-      "pct": 0.35
+      "value": "$49,857.30",
+      "pct": -0.02
     }
   ]
 }
