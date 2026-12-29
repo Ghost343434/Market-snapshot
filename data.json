@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T21:55:27.560363Z",
+  "updated_at": "2026-12-29T03:22:48.433892Z",
   "theme": {
     "title": "Quiet Session",
-    "summary": "Energy (+0.35%) and Materials (+0.28%) led the market today, while Communication Svcs (-0.59%) and Financials (-0.43%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -0.24%, defensives -0.06%, and value/cyclicals +0.04% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -0.16%, Dow -0.11%, Nasdaq -0.38% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at -0.34%. The VIX rose 4.12% to 15.43, pointing to a bit more caution creeping in beneath the surface. Gold slipped 0.60% to $3,607.00, crude oil was little changed at $80.12, and bitcoin slipped 1.29% \u2014 cross-asset moves weren't all pointing the same direction as equities."
+    "summary": "Energy (+0.35%) and Materials (+0.28%) led the market today, while Communication Svcs (-0.59%) and Financials (-0.43%) brought up the rear. Performance didn't cluster cleanly by style \u2014 growth averaged -0.24%, defensives -0.06%, and value/cyclicals +0.04% \u2014 more a stock-by-stock market than a single broad theme. Major indices moved in a tighter band \u2014 S&P 500 -0.16%, Dow -0.11%, Nasdaq -0.38% \u2014 without one clearly dominating. Small caps moved roughly in line with the broader market, with the Russell 2000 at -0.34%. The VIX rose 4.12% to 15.43, pointing to a bit more caution creeping in beneath the surface. Gold slipped 0.20% to $3,621.40, crude oil was little changed at $80.83, and bitcoin gained 0.60% \u2014 cross-asset moves weren't all pointing the same direction as equities."
   },
   "indices": [
     {
@@ -91,18 +91,18 @@
     },
     {
       "label": "Gold (oz)",
-      "value": "$3,607.00",
-      "pct": -0.6
+      "value": "$3,621.40",
+      "pct": -0.2
     },
     {
       "label": "WTI Crude",
-      "value": "$80.12",
-      "pct": -1.14
+      "value": "$80.83",
+      "pct": -0.26
     },
     {
       "label": "Bitcoin",
-      "value": "$48,612.31",
-      "pct": -1.29
+      "value": "$48,942.79",
+      "pct": 0.6
     }
   ]
 }
